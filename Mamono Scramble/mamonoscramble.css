@@ -123,6 +123,8 @@ body.sheet-darkmode .mns input[type=text],body.sheet-darkmode .mns input[type=nu
 .mns button[type=action].bub::before{content:"";position:absolute;left:-7px;top:-7px;right:-7px;bottom:-9px}
 .mns button[type=action].bub::after{content:"";position:absolute;left:3px;bottom:-5px;border-top:4px solid var(--ink);border-right:4px solid transparent}
 .mns button[type=action].bub:hover{background:#ffe600}
+/* Modify - the delete and move handles of Roll20 (.itemcontrol, as big as the row) stay above the fields and buttons of the row */
+.mns .repcontainer.editmode .itemcontrol{z-index:10}
 .mns .mg .repcontrol{position:absolute;right:0;bottom:-29px;display:flex;gap:6px;height:22px;margin:0;overflow:visible}
 .mns .mg .repcontrol button{float:none;height:22px;margin:0;padding:0 9px;border:1px solid var(--ink);border-radius:0;background:var(--paper);box-shadow:none;text-shadow:none;color:var(--ink);font:700 12px/20px 'Noto Sans KR',sans-serif}
 .mns .et{min-height:40px}

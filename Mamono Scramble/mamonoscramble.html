@@ -94,4 +94,7 @@ on('clicked:c1out', () => send('c1_', 'clan_name', { name: '스크램블!', timi
 // 더한 줄
 const rowOf = (e, sec) => { const m = `${e.sourceAttribute || ''} ${e.triggerName || ''}`.match(new RegExp(`repeating_${sec}_([^_\\s]+)_`, 'i')); return m ? `repeating_${sec}_${m[1]}_` : null; };
 [['magi', 'character_name'], ['cmagi', 'clan_name']].forEach(([sec, who]) => on(`clicked:repeating_${sec}:out`, e => { const row = rowOf(e, sec); if (row) send(row, who); }));
+
+// +Add 만 하고 비워 둔 줄은 저장된 값이 없어서, 지워도 Roll20 이 화면을 다시 그리지 않아 그대로 남는다 → 값을 하나 저장해 다시 그리게 한다
+on('remove:repeating_cmagi remove:repeating_magi', () => setAttrs({ row_removed: Date.now() }));
 </script>
