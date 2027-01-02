@@ -297,7 +297,7 @@ body.sheet-darkmode .emk span.mir{background:var(--bg,transparent);color:var(--f
 .emk .uf[value="1"] ~ div.auto span.mir{text-decoration:inherit}
 .emk .n span.mir{padding:3px 0 3px 2px;border-bottom:1px solid var(--line);--fg:var(--ink);line-height:19px}
 .emk div.auto > span.mir{grid-area:1/1;display:block;visibility:hidden;white-space:pre-wrap;overflow-wrap:anywhere;word-break:break-word;pointer-events:none}
-.emk div.auto > span.mir::after{content:"."}
+.emk div.auto > span.mir::after{content:"";display:inline-block}
 .emk div.auto > textarea.at{grid-area:1/1;align-self:stretch;position:static;width:100%;height:auto;min-height:0;margin:0;overflow:hidden;resize:none;field-sizing:content}
 .emk div.auto > textarea.at:focus{overflow-y:auto}
 /* end auto height text fields */
