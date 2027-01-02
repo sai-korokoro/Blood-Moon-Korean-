@@ -213,7 +213,7 @@ body.sheet-darkmode .vtg span.mir{background-color:var(--bg,transparent);color:v
 .vtg .cu span.mir{padding-left:8px;padding-right:3px}
 .vtg .two span.mir{padding:3px 9px 5px 17px}
 .vtg div.auto > span.mir{grid-area:1/1;display:block;visibility:hidden;white-space:pre-wrap;overflow-wrap:anywhere;word-break:break-word;pointer-events:none}
-.vtg div.auto > span.mir::after{content:"."}
+.vtg div.auto > span.mir::after{content:"";display:inline-block}
 .vtg div.auto > textarea.at{grid-area:1/1;align-self:stretch;position:static;width:100%;height:auto;min-height:0;margin:0;overflow:hidden;resize:none;field-sizing:content}
 .vtg div.auto > textarea.at:focus{overflow-y:auto}
 /* end auto height text fields */

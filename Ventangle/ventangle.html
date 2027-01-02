@@ -188,4 +188,7 @@ const SAY = { power: ['파워', ['kind']], wear: ['웨어', []], contact: ['인�
 Object.entries(SAY).forEach(([sec, [name, keys]]) => onRow(`clicked:repeating_${sec}:say`, sec, ['name', 'effect', ...keys], ['character_name'], (v, row) => {
   if (text(row.name)) say(v, row.name, { sub: name, ...Object.fromEntries(keys.map(k => [k, row[k]])), text: row.effect });
 }));
+
+// +Add 만 하고 비워 둔 줄은 저장된 값이 없어서, 지워도 Roll20 이 화면을 다시 그리지 않아 그대로 남는다 → 값을 하나 저장해 다시 그리게 한다
+on(['contact', 'custom1', 'custom2', 'custom3', 'custom4', 'item', 'power', 'wear'].map(s => `remove:repeating_${s}`).join(' '), () => setAttrs({ row_removed: Date.now() }));
 </script>
