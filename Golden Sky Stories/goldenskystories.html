@@ -202,4 +202,7 @@ on('clicked:repeating_weaknesses:useadditional', e => usePower(rowOf(e), 'additi
     });
   });
 })));
+
+// +Add 만 하고 비워 둔 줄은 저장된 값이 없어서, 지워도 Roll20 이 화면을 다시 그리지 않아 그대로 남는다 → 값을 하나 저장해 다시 그리게 한다
+on('remove:repeating_connections remove:repeating_powers remove:repeating_threads remove:repeating_weaknesses', () => setAttrs({ row_removed: Date.now() }));
 </script>
