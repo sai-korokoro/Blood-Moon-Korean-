@@ -225,4 +225,7 @@ onRow('skill', 'roll', ['name', 'check', 'check_mod', 'difficulty', 'effect', ..
 onRow('skill', 'say', ['name', 'effect', ...INFO], (v, row) => { if (text(row.name)) say(v, row.name, info(row, INFO)); });
 onRow('skill', 'dmg', ['name', 'dmg_type', 'dmg_dice', 'dmg_bonus'], (v, row) => { if (text(row.dmg_type)) damage(v, text(row.name) || '대미지', row.dmg_type, num(row.dmg_dice), num(row.dmg_bonus)); });
 onRow('item', 'say', ['name', 'kind', 'timing', 'count', 'limit', 'effect'], (v, row) => { if (text(row.name)) say(v, row.name, info(row, ['kind', 'timing', 'count', 'limit'])); });
+
+// +Add 만 하고 비워 둔 줄은 저장된 값이 없어서, 지워도 Roll20 이 화면을 다시 그리지 않아 그대로 남는다 → 값을 하나 저장해 다시 그리게 한다
+on('remove:repeating_deviation remove:repeating_item remove:repeating_partner remove:repeating_skill', () => setAttrs({ row_removed: Date.now() }));
 </script>

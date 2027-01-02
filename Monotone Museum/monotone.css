@@ -339,7 +339,7 @@ body.sheet-darkmode .mtm span.mir{background-color:var(--bg,transparent);color:v
 .mtm .lo[value="1"] + .tr span.mir{color:var(--sub);text-decoration:line-through}
 .mtm .gp span.mir,.mtm .me span.mir{min-height:44px;padding:4px 7px 5px;line-height:18px;border:1px solid var(--edge);border-top:0}
 .mtm div.auto > span.mir{grid-area:1/1;display:block;visibility:hidden;white-space:pre-wrap;overflow-wrap:anywhere;word-break:break-word;pointer-events:none}
-.mtm div.auto > span.mir::after{content:"."}
+.mtm div.auto > span.mir::after{content:"";display:inline-block}
 .mtm div.auto > textarea.at{grid-area:1/1;align-self:stretch;position:static;width:100%;height:auto;min-height:0;margin:0;overflow:hidden;resize:none;field-sizing:content}
 .mtm div.auto > textarea.at:focus{overflow-y:auto}
 /* end auto height text fields */
