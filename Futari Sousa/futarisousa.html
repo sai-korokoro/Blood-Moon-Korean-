@@ -437,4 +437,7 @@ on('clicked:preuse', () => getAttrs(['sheet_type', 'character_name'].concat(DATA
   post(T + field('title', `사전 조사 시트 · ${asi ? '조수' : '탐정'}`) + field('sub', '사용') + field('who', v.character_name)
     + (picked.length ? rows(picked) : field('effect', '체크한 항목이 없어요')));
 }));
+
+// +Add 만 하고 비워 둔 줄은 저장된 값이 없어서, 지워도 Roll20 이 화면을 다시 그리지 않아 그대로 남는다 → 값을 하나 저장해 다시 그리게 한다
+on(['acts', 'box', 'exasi', 'exdet', 'guests', 'jtdislike', 'jtlike', 'keeps', 'knew', 'pcards', 'pdislike', 'plike', 'tadislike', 'talike', 'tcards', 'tddislike', 'tdlike', 'tjdislike', 'tjlike'].map(s => `remove:repeating_${s}`).join(' '), () => setAttrs({ row_removed: Date.now() }));
 </script>

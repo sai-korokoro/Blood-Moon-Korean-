@@ -88,6 +88,8 @@
 .futari .fr.pair b+input+b{width:auto;margin-left:10px}
 .futari .hint{flex:none;font-size:11px;color:var(--sub)}
 .futari .rephead{display:grid;font:700 12px/1.6 var(--serif);border-bottom:1px solid var(--ink);text-align:center}
+/* Modify - the delete and move handles of Roll20 (.itemcontrol, as big as the row) stay above the fields and buttons of the row */
+.futari .repcontainer.editmode .itemcontrol{z-index:10}
 .futari .repcontrol{display:flex;justify-content:flex-start;gap:6px;margin-top:4px}
 .futari .repcontrol button{font-size:11px;padding:1px 8px;border:1px dashed var(--line);background:none;color:var(--sub);border-radius:3px;box-shadow:none;text-shadow:none}
 .futari .repcontrol button:hover{color:var(--ink);border-color:var(--ink)}
@@ -275,7 +277,7 @@
 .futari .casegrid span.mir{min-height:60px}
 .futari .pcard span.mir{padding:6px 8px;font-size:12px}
 .futari div.auto > span.mir{grid-area:1/1;display:block;visibility:hidden;white-space:pre-wrap;overflow-wrap:anywhere;word-break:break-word;pointer-events:none}
-.futari div.auto > span.mir::after{content:"."}
+.futari div.auto > span.mir::after{content:"";display:inline-block}
 .futari div.auto > textarea.at{grid-area:1/1;align-self:stretch;position:static;width:100%;height:auto;min-height:0;margin:0;overflow:hidden;resize:none;field-sizing:content}
 .futari div.auto > textarea.at:focus{overflow-y:auto}
 /* end auto height text fields */
