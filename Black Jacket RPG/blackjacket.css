@@ -148,6 +148,8 @@ body.sheet-darkmode .bj input[type=text],body.sheet-darkmode .bj input[type=numb
 .bj .ph{min-height:21px;border-top:0;background:var(--cell);font-weight:900}
 .bj .ph > span{justify-content:center}
 .bj .repcontainer[data-groupname=repeating_power] .repitem{position:relative}
+/* Modify - the delete and move handles of Roll20 (.itemcontrol, as big as the row) stay above the fields and buttons of the row */
+.bj .repcontainer.editmode .itemcontrol{z-index:10}
 .bj .repcontrol{display:flex;justify-content:flex-end;gap:6px;min-height:0;margin:0;padding:3px 5px;border-top:1px dashed var(--line)}
 .bj .repcontrol button[class*=repcontrol]{float:none;min-width:0;height:18px;margin:0;padding:0 8px 2px;border:1px solid var(--ink);border-radius:0;background:var(--paper);box-shadow:none;text-shadow:none;color:var(--ink);font:700 11px/15px var(--sans)}
 .bj .mm{border:1.5px solid var(--ink);border-top:0;background:var(--paper)}
