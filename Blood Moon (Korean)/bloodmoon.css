@@ -178,6 +178,8 @@
 .bm .fab-h{font-size:11px;color:var(--sub);border-bottom:1px solid var(--line)}
 .bm .fa+.fa{border-top:1px dashed var(--line)}
 /* Roll20 +Add / Modify bar */
+/* Modify - the delete and move handles of Roll20 (.itemcontrol, as big as the row) stay above the fields and buttons of the row */
+.bm .repcontainer.editmode .itemcontrol{z-index:10}
 .bm .repcontrol{display:flex;justify-content:flex-end;gap:4px;margin-top:4px;padding:0;background:none}
 .bm .repcontrol button{width:22px;height:22px;min-width:0;margin:0;padding:0;border:0;border-radius:50%;box-shadow:none;text-shadow:none;font-size:0;line-height:0;color:transparent;cursor:pointer;background:var(--bar) url("https://raw.githubusercontent.com/Roll20/roll20-character-sheets/master/Blood%20Moon%20%28Korean%29/images/edit.png") center/12px no-repeat}
 .bm .repcontrol button.repcontrol_add{background-image:url("https://raw.githubusercontent.com/Roll20/roll20-character-sheets/master/Blood%20Moon%20%28Korean%29/images/add.png")}
@@ -274,7 +276,7 @@
 .bm .li span.mir.eff{min-height:28px;font-size:12px;color:var(--sub);background:var(--cell);border:0;border-radius:4px;padding:3px 8px}
 .bm span.mir.memo{min-height:110px;background:var(--cell);border:0;border-radius:2px;padding:10px}
 .bm div.auto > span.mir{grid-area:1/1;display:block;visibility:hidden;white-space:pre-wrap;overflow-wrap:anywhere;word-break:break-word;pointer-events:none}
-.bm div.auto > span.mir::after{content:"."}
+.bm div.auto > span.mir::after{content:"";display:inline-block}
 .bm div.auto > textarea.at{grid-area:1/1;align-self:stretch;position:static;width:100%;height:auto;min-height:0;margin:0;overflow:hidden;resize:none;field-sizing:content}
 .bm div.auto > textarea.at:focus{overflow-y:auto}
 /* end auto height text fields */

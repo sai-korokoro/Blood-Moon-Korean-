@@ -718,4 +718,7 @@ on('clicked:rnd', () => getAttrs(['nd_count', 'nd_mod'], v => {
   post(`&{template:bloodmoon} {{res=[[0]]}} {{dice=[[0]]}} {{nd=[[${n}d6]]}} {{mod=[[${m}]]}} {{title=${n}D6${m ? (m > 0 ? '+' : '') + m : ''}}}`,
     R => ({ dice: R.nd.dice.join(', '), res: `${R.nd.result + m}` }));
 }));
+
+// +Add 만 하고 비워 둔 줄은 저장된 값이 없어서, 지워도 Roll20 이 화면을 다시 그리지 않아 그대로 남는다 → 값을 하나 저장해 다시 그리게 한다
+on(['abilities', 'dominance', 'followers', 'happiness', 'items', 'relations'].map(s => `remove:repeating_${s}`).join(' '), () => setAttrs({ row_removed: Date.now() }));
 </script>
