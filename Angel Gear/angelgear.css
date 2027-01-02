@@ -290,7 +290,7 @@ body.sheet-darkmode .ang span.mir{background-color:var(--bg,transparent);color:v
 .ang .mm span.mir{min-height:50px;padding:5px 10px 7px;line-height:21px}
 .ang .fx span.mir{padding-left:9px}
 .ang div.auto > span.mir{grid-area:1/1;display:block;visibility:hidden;white-space:pre-wrap;overflow-wrap:anywhere;word-break:break-word;pointer-events:none}
-.ang div.auto > span.mir::after{content:"."}
+.ang div.auto > span.mir::after{content:"";display:inline-block}
 .ang div.auto > textarea.at{grid-area:1/1;align-self:stretch;position:static;width:100%;height:auto;min-height:0;margin:0;overflow:hidden;resize:none;field-sizing:content}
 .ang div.auto > textarea.at:focus{overflow-y:auto}
 /* end auto height text fields */
