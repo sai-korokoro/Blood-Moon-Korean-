@@ -170,6 +170,8 @@
 .amadeus .sg input:checked+span{border-color:var(--ink);background:var(--ink);color:var(--paper)}
 
 /* Roll20 repeating section buttons */
+/* Modify - the delete and move handles of Roll20 (.itemcontrol, as big as the row) stay above the fields and buttons of the row */
+.amadeus .repcontainer.editmode .itemcontrol{z-index:10}
 .amadeus .repcontrol{display:flex;justify-content:flex-start;gap:6px;margin-top:4px}
 .amadeus .repcontrol button{font-size:11px;padding:1px 8px;border:1px dashed var(--line);background:none;color:var(--sub);border-radius:3px;box-shadow:none;text-shadow:none}
 .amadeus .repcontrol button:hover{color:var(--ink);border-color:var(--ink)}
@@ -180,7 +182,7 @@
 .amadeus span.mir{display:block}
 .amadeus .ae span.mir{font-size:11.5px;line-height:1.45}
 .amadeus div.auto > span.mir{grid-area:1/1;display:block;visibility:hidden;white-space:pre-wrap;overflow-wrap:anywhere;word-break:break-word;pointer-events:none}
-.amadeus div.auto > span.mir::after{content:"."}
+.amadeus div.auto > span.mir::after{content:"";display:inline-block}
 .amadeus div.auto > textarea.at{grid-area:1/1;align-self:stretch;position:static;width:100%;height:auto;min-height:0;margin:0;overflow:hidden;resize:none;field-sizing:content}
 .amadeus div.auto > textarea.at:focus{overflow-y:auto}
 /* end auto height text fields */
