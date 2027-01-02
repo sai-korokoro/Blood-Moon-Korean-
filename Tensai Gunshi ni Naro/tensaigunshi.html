@@ -204,4 +204,7 @@ on('clicked:march', () => field((v, areas) => {
   cast({ title: '진군 판정', who: v.war === 'invasion' ? '침공전' : v.war === 'defense' ? '방위전' : '', march: 1, ...info, [loss ? 'hploss' : 'hpsame']: loss ? `${minus(-loss)} (${hp} → ${Math.max(0, hp - loss)})` : '그대로' }, {}, () => ({}));
 }));
 on('clicked:next', () => getSectionIDs('unit', ids => getAttrs(['round'], v => setAttrs({ round: String(num(v.round) + 1), phase: '1', ...Object.fromEntries(ids.map(id => [`repeating_unit_${id}_done`, '0'])) }, { silent: true }))));
+
+// +Add 만 하고 비워 둔 줄은 저장된 값이 없어서, 지워도 Roll20 이 화면을 다시 그리지 않아 그대로 남는다 → 값을 하나 저장해 다시 그리게 한다
+on('remove:repeating_ally remove:repeating_skill remove:repeating_talent remove:repeating_unit', () => setAttrs({ row_removed: Date.now() }));
 </script>

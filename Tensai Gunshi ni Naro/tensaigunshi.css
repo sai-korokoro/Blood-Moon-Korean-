@@ -307,7 +307,7 @@ body.sheet-darkmode .tg span.mir{background:var(--bg,transparent);color:var(--fg
 .tg .pn1 .g2 span.mir{min-height:44px}
 .tg .memo span.mir{padding:0 10px;line-height:24px}
 .tg div.auto > span.mir{grid-area:1/1;display:block;visibility:hidden;white-space:pre-wrap;overflow-wrap:anywhere;word-break:break-word;pointer-events:none}
-.tg div.auto > span.mir::after{content:"."}
+.tg div.auto > span.mir::after{content:"";display:inline-block}
 .tg div.auto > textarea.at{grid-area:1/1;align-self:stretch;position:static;width:100%;height:auto;min-height:0;margin:0;overflow:hidden;resize:none;field-sizing:content}
 .tg div.auto > textarea.at:focus{overflow-y:auto}
 /* end auto height text fields */
