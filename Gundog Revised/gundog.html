@@ -566,4 +566,7 @@ range(8).forEach(i => on(`clicked:art${i}`, () => getAttrs(['character_name', `a
   setAttrs({ [`art${i}_used`]: '1' });
   startRoll(`${TPL}${head(text(v[`art${i}_name`]) || '클래스 아츠', v.character_name)}${field('eff', v[`art${i}_effect`])}`, r => finishRoll(r.rollId, {}));
 })));
+
+// +Add 만 하고 비워 둔 줄은 저장된 값이 없어서, 지워도 Roll20 이 화면을 다시 그리지 않아 그대로 남는다 → 값을 하나 저장해 다시 그리게 한다
+on('remove:repeating_weapons', () => setAttrs({ row_removed: Date.now() }));
 </script>

@@ -580,7 +580,7 @@ body.sheet-darkmode .gd.s .ur.l > .k input[type=text]{background-color:var(--pap
 body.sheet-darkmode .gd span.mir{background-color:transparent;color:inherit;border-color:var(--bd)}
 .gd span.mir:focus{box-shadow:none;outline:2px solid var(--ac);outline-offset:-1px}
 .gd.s div.auto > span.mir{grid-area:1/1;display:block;visibility:hidden;white-space:pre-wrap;overflow-wrap:anywhere;word-break:break-word;pointer-events:none}
-.gd.s div.auto > span.mir::after{content:"."}
+.gd.s div.auto > span.mir::after{content:"";display:inline-block}
 .gd.s div.auto > textarea.at{grid-area:1/1;align-self:stretch;position:static;width:100%;height:auto;min-height:0;margin:0;overflow:hidden;resize:none;field-sizing:content}
 .gd.s div.auto > textarea.at:focus{overflow-y:auto}
 /* end auto height text fields */
