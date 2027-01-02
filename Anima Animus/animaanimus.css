@@ -272,7 +272,7 @@ body.sheet-darkmode .anm span.mir{background-color:transparent;color:inherit}
 .anm .xf span.mir{padding:7px 0 8px}
 .anm .ft span.mir{padding:12px 9px 13px}
 .anm div.auto > span.mir{grid-area:1/1;display:block;visibility:hidden;white-space:pre-wrap;overflow-wrap:anywhere;word-break:break-word;pointer-events:none}
-.anm div.auto > span.mir::after{content:"."}
+.anm div.auto > span.mir::after{content:"";display:inline-block}
 .anm div.auto > textarea.at{grid-area:1/1;align-self:stretch;position:static;width:100%;height:auto;min-height:0;margin:0;overflow:hidden;resize:none;field-sizing:content}
 .anm div.auto > textarea.at:focus{overflow-y:auto}
 /* end auto height text fields */
