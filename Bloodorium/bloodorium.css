@@ -1,0 +1,217 @@
+@import url('https://fonts.googleapis.com/css?family=Manufacturing+Consent|UnifrakturMaguntia|Gowun+Batang:400,700|Noto+Sans+KR:400,500,700');
+/* Bloodorium (Korean) for Roll20: portrait layout after the two official sheets.
+   Keep this file safe for the Roll20 chat-card pipeline (roll20kit/LESSONS.md): ASCII only, old Google Fonts address, no data addresses,
+   no at-rules besides the import, chat card rules first. Built by src/build.py (collected point positions are generated). */
+
+.sheet-rolltemplate-bloodorium .sheet-card{--ink:#1d1817;--on:#ffffff;--sub:#5d5a59;--dot:#8b8888;--box:#ffffff;--top:#f6f6f6;--btm:#e2e3e4;margin-left:-7px;border:1px solid var(--ink);background:linear-gradient(160deg,var(--top),var(--btm));color:var(--ink);font:13px/1.5 'Gowun Batang','Batang',serif;text-align:left;word-break:keep-all;overflow-wrap:anywhere}
+.sheet-rolltemplate-bloodorium.sheet-rolltemplate-darkmode .sheet-card{--ink:#e4e1df;--on:#1d1817;--sub:#b5b1ae;--dot:#77736f;--box:#2b292a;--top:#2a2829;--btm:#1f1d1e}
+.sheet-rolltemplate-bloodorium .inlinerollresult,.sheet-rolltemplate-bloodorium .inlinerollresult.fullcrit,.sheet-rolltemplate-bloodorium .inlinerollresult.fullfail,.sheet-rolltemplate-bloodorium .inlinerollresult.importantroll{background:none;border:0;padding:0;color:inherit;font:inherit}
+.sheet-rolltemplate-bloodorium .sheet-hd{background:var(--ink);color:var(--on);padding:5px 30px 6px 12px;font-weight:700;font-size:16px;line-height:1.3;clip-path:polygon(0 0,100% 0,calc(100% - 22px) 100%,0 100%)}
+.sheet-rolltemplate-bloodorium .sheet-wh{display:flex;justify-content:space-between;gap:10px;padding:5px 12px 0;font-size:12.5px;color:var(--sub)}
+.sheet-rolltemplate-bloodorium .sheet-tx{padding:5px 12px;font:13px/1.55 'Noto Sans KR','Malgun Gothic',sans-serif;white-space:pre-wrap}
+.sheet-rolltemplate-bloodorium .sheet-tx:last-child{padding-bottom:10px}
+.sheet-rolltemplate-bloodorium .sheet-tx b{display:block;font:700 12px/1.5 'Gowun Batang','Batang',serif}
+.sheet-rolltemplate-bloodorium .sheet-ds{color:var(--sub)}
+.sheet-rolltemplate-bloodorium .sheet-dd{display:flex;flex-wrap:wrap;gap:12px 14px;padding:14px 17px 13px}
+.sheet-rolltemplate-bloodorium .sheet-d{box-sizing:border-box;flex:none;display:flex;align-items:center;justify-content:center;width:24px;height:24px;background:var(--box);border:1px solid var(--ink);transform:rotate(45deg)}
+.sheet-rolltemplate-bloodorium .sheet-d b{transform:rotate(-45deg);font-weight:700;font-size:16px;line-height:1}
+.sheet-rolltemplate-bloodorium .sheet-on{background:var(--ink);color:var(--on)}
+.sheet-rolltemplate-bloodorium .sheet-mo{padding:0 12px 6px;text-align:right;font-size:12.5px;color:var(--sub)}
+.sheet-rolltemplate-bloodorium .sheet-rs{display:flex;align-items:center;justify-content:center;gap:11px;border-top:1.5px dotted var(--dot);padding:6px 10px 8px;font-size:14px;line-height:1.5}
+.sheet-rolltemplate-bloodorium .sheet-rs strong{font:400 44px/1 'Manufacturing Consent','UnifrakturMaguntia',serif}
+
+/* Sheet tokens. Dark mode follows Roll20 */
+.bdm{--ink:#1d1817;--on:#ffffff;--box:#ffffff;--sub:#5d5a59;--dot:#8b8888;--bar:#c4c5c7;--off:#767371;--top:#f4f4f4;--btm:#dfe0e1;--shine:rgba(255,255,255,.38);--el:#9fa1a3;--er:#4b4849;--sh:rgba(0,0,0,.36);
+  --bt:'Gowun Batang','Batang',serif;--sans:'Noto Sans KR','Malgun Gothic',sans-serif;--bl:'Manufacturing Consent','UnifrakturMaguntia',serif}
+.sheet-darkmode .bdm{--ink:#e4e1df;--on:#1d1817;--box:#2c2a2b;--sub:#b5b1ae;--dot:#77736f;--bar:#4a4748;--off:#96928f;--top:#262425;--btm:#1b191a;--shine:rgba(255,255,255,.035);--el:#4d4a4b;--er:#6d696a;--sh:rgba(255,255,255,.42)}
+.bdm{position:relative;overflow:hidden;min-width:820px;max-width:1400px;padding:16px 22px 14px 18px;color:var(--ink);font:13px/1.4 var(--bt);text-align:left;word-break:keep-all;
+  background:linear-gradient(90deg,var(--el) 8px,transparent 8px,transparent calc(100% - 9px),var(--er) calc(100% - 9px)),
+  linear-gradient(118deg,transparent 78%,var(--shine) 78% 80%,transparent 80% 84%,var(--shine) 84% 85%,transparent 85%) 0 0/100% 420px no-repeat,
+  linear-gradient(28deg,transparent 88%,var(--shine) 88% 91%,transparent 91%) 0 0/100% 420px no-repeat,
+  linear-gradient(160deg,var(--top),var(--btm))}
+.bdm,.bdm *{box-sizing:border-box}
+.bdm input[type=text],.bdm input[type=number],.bdm textarea,.bdm select{display:block;width:100%;min-width:0;height:auto;margin:0;padding:3px 4px;background:transparent;color:var(--ink);border:0;border-radius:0;box-shadow:none;font:500 13px/1.5 var(--sans);outline:0}
+.bdm input[type=text]:focus,.bdm input[type=number]:focus,.bdm textarea:focus{outline:1px solid var(--dot);outline-offset:-1px}
+.bdm input[type=number]{-moz-appearance:textfield}
+.bdm input[type=number]::-webkit-inner-spin-button,.bdm input[type=number]::-webkit-outer-spin-button{-webkit-appearance:none;margin:0}
+body.sheet-darkmode .bdm input[type=text],body.sheet-darkmode .bdm input[type=number],body.sheet-darkmode .bdm textarea{background-color:transparent;color:var(--ink)}
+.bdm button[type=action]{flex:none;display:flex;align-items:center;justify-content:center;width:24px;height:24px;min-width:0;margin:0;padding:0;background:none;border:0;border-radius:0;box-shadow:none;text-shadow:none;color:inherit;cursor:pointer}
+.bdm button[type=action]:focus-visible,.bdm select:focus-visible,.bdm input[type=checkbox].ck:focus-visible{outline:2px solid var(--sub);outline-offset:1px}
+.bdm i{font-style:normal}
+
+/* frame */
+.bdm .g{display:grid;grid-template-columns:minmax(0,1fr) 186px;gap:16px}
+.bdm .lf,.bdm .rt,.bdm .md,.bdm .cs,.bdm .st{min-width:0;display:flex;flex-direction:column}
+.bdm .tp{display:grid;grid-template-columns:238px minmax(0,1fr);gap:18px;margin-bottom:12px}
+.bdm .md > .cs,.bdm .md > .st{flex:1}
+.bdm .logo{font:400 57px/1 var(--bl);letter-spacing:-.5px;margin:2px 0 8px;white-space:nowrap}
+.bdm .id select,body.sheet-darkmode .bdm .id select{height:32px;padding:3px 20px 4px;border:1.5px solid var(--ink);color:var(--ink);font:700 15px/1.2 var(--bt);text-align:center;text-align-last:center;-webkit-appearance:none;appearance:none;cursor:pointer;
+  background:linear-gradient(45deg,transparent 50%,var(--sub) 50%) right 11px center/4px 4px no-repeat,linear-gradient(-45deg,transparent 50%,var(--sub) 50%) right 7px center/4px 4px no-repeat}
+.bdm .id option{background:var(--box);color:var(--ink)}
+.bdm .fl{border-bottom:1.5px dotted var(--dot);padding:7px 0 1px}
+.bdm .fl b,.bdm .dc b{display:inline-block;background:var(--ink);color:var(--on);font:700 12px/18px var(--bt);padding:0 8px}
+.bdm .fl b{display:block;width:max-content}
+.bdm .fl input[type=text]{font-size:15px;height:25px;padding:0 4px}
+.bdm .md input[type=text].sce{height:31px;margin-bottom:12px;background:var(--box);border-bottom:1.5px dotted var(--dot);font:700 14.5px/1.4 var(--bt);text-align:center}
+.bdm .dc{display:flex;align-items:center;justify-content:center;gap:6px;margin-bottom:8px}
+.bdm .dc b{font-size:13px;line-height:24px}
+
+/* slashed band title */
+.bdm .tt{text-align:center;position:relative;margin:0 auto 5px;width:max-content}
+.bdm .tt i{display:block;font:400 14px/1 var(--bl);letter-spacing:1.5px;margin-bottom:2px}
+.bdm .tt b{display:block;position:relative;background:var(--ink);color:var(--on);font:700 14px/22px var(--bt);letter-spacing:1.5px;padding:0 34px;clip-path:polygon(22px 0,100% 0,calc(100% - 22px) 100%,0 100%)}
+.bdm .tt::before,.bdm .tt::after{content:"";position:absolute;bottom:-4px;width:43px;border-top:1px solid var(--ink);transform:rotate(-45deg);transform-origin:0 0}
+.bdm .tt::before{left:-4px}
+.bdm .tt::after{left:calc(100% - 26px)}
+
+/* box with two cut corners */
+.bdm .cut{position:relative;display:flex;min-width:0}
+.bdm .o{--k:20px;flex:1;min-width:0;display:flex;background:var(--ink);padding:1.2px;clip-path:polygon(var(--k) 0,100% 0,100% calc(100% - var(--k)),calc(100% - var(--k)) 100%,0 100%,0 var(--k))}
+.bdm .n{flex:1;min-width:0;display:flex;flex-direction:column;background:var(--box);padding:8px 7px 7px;clip-path:polygon(calc(var(--k) - .5px) 0,100% 0,100% calc(100% - var(--k) + .5px),calc(100% - var(--k) + .5px) 100%,0 100%,0 calc(var(--k) - .5px))}
+.bdm .x::before,.bdm .x::after{content:"";position:absolute;width:42px;border-top:1px solid var(--ink);transform:rotate(-45deg);z-index:1;pointer-events:none}
+.bdm .x::before{left:-11px;top:9px}
+.bdm .x::after{right:-11px;bottom:9px}
+.bdm .s .o{--k:9px}
+.bdm .dbl{flex:1}
+.bdm .dbl .o{padding:1.5px}
+.bdm .dbl .n{box-shadow:inset 0 0 0 3px var(--box),inset 0 0 0 4px var(--ink);padding:11px 14px 9px}
+.bdm .ln{display:flex;align-items:center;border-bottom:1.5px dotted var(--dot);min-height:28px}
+.bdm .ln > .lb{padding-bottom:.75px}
+.bdm .ln input[type=text]{padding-bottom:3.6px}
+.bdm .ln div.auto{align-self:center}
+.bdm .first{padding-left:12px}
+.bdm .end{border-bottom:0}
+.bdm .lb{flex:none;font:700 12px/1.3 var(--bt);letter-spacing:.3px}
+.bdm textarea.big{font:700 14.5px/1.4 var(--bt)}
+.bdm .bk{flex:1;display:flex;flex-direction:column;min-width:0;padding-top:4px}
+.bdm .bk textarea{padding:2px 0 0}
+.bdm .dot,.bdm .fix{border-bottom:1.5px dotted var(--dot)}
+.bdm .fix{flex:0 0 auto;min-height:62px}
+.bdm .fix2{flex:0 0 auto;min-height:74px}
+
+/* skills, triggers, focus doctrines */
+.bdm .sk,.bdm .tr{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px}
+.bdm .sk{background:linear-gradient(var(--bar),var(--bar)) 0 22.7%/100% 16px no-repeat,linear-gradient(var(--bar),var(--bar)) 0 76%/100% 16px no-repeat,linear-gradient(var(--bar),var(--bar)) 15.9% 50%/16px 30px no-repeat,linear-gradient(var(--bar),var(--bar)) 84.1% 50%/16px 30px no-repeat}
+.bdm .sk .cut{min-height:206px}
+.bdm .tr .cut{min-height:318px}
+.bdm .fo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 22px;padding-left:12px;margin-bottom:14px}
+.bdm .fx{position:relative;display:flex}
+.bdm .fx .cut{flex:1;min-height:78px}
+.bdm .no{position:absolute;left:-13px;top:50%;width:26px;height:26px;margin-top:-13px;background:var(--ink);transform:rotate(45deg);z-index:2;display:flex;align-items:center;justify-content:center}
+.bdm .no b{color:var(--on);font:400 18px/1 var(--bl);transform:rotate(-45deg)}
+
+/* roll button: a diamond die. Speech bubble: show the text in chat */
+.bdm .go::before{content:"";width:13px;height:13px;border:1.5px solid var(--ink);transform:rotate(45deg);background:radial-gradient(circle,var(--ink) 2px,var(--box) 2.6px)}
+.bdm .go:hover::before{background:radial-gradient(circle,var(--box) 2px,var(--ink) 2.6px)}
+.bdm .say::before{content:"";width:14px;height:10px;border:1.5px solid var(--ink);background:linear-gradient(var(--ink),var(--ink)) center 3px/8px 1px no-repeat}
+.bdm .say:hover::before{background:var(--ink)}
+.bdm .hv[value="0"] + button.go,.bdm .hv[value="1"] + button.go + button.say{display:none}
+
+/* HP and gauge */
+.bdm .dia{position:relative;width:186px;height:178px;margin-bottom:10px}
+.bdm .d{position:absolute;background:var(--box);border:1px solid var(--ink);transform:rotate(45deg);display:flex;align-items:center;justify-content:center}
+.bdm .d::before,.bdm .d::after{content:"";position:absolute;pointer-events:none;border:solid var(--ink)}
+.bdm .d::before{inset:-1px -9px;border-width:1px 0}
+.bdm .d::after{inset:-9px -1px;border-width:0 1px}
+.bdm .d input[type=number]{position:relative;z-index:1;transform:rotate(-45deg);text-align:center;padding:0;font:400 54px/1 var(--bl)}
+.bdm .m{width:108px;height:108px;left:25px;top:32px}
+.bdm .q{width:36px;height:36px;right:5px}
+.bdm .q input[type=number]{font-size:25px}
+.bdm .q::before{inset:-1px -5px}
+.bdm .q::after{inset:-5px -1px}
+.bdm .q1{bottom:12px}
+.bdm .q2{top:26px}
+.bdm .br{position:absolute;right:38px;width:30px;height:11px;background:var(--bar)}
+.bdm .b1{bottom:41px;transform:rotate(45deg)}
+.bdm .b2{top:54px;transform:rotate(-45deg)}
+.bdm .tg{position:absolute;background:var(--ink);color:var(--on);text-align:center;white-space:nowrap;font:700 11.5px/16px var(--bt);padding:0 14px 0 12px;clip-path:polygon(15px 0,100% 0,calc(100% - 15px) 100%,0 100%)}
+.bdm .h{left:-16px;top:10px;width:96px;padding:3px 24px 4px 20px;font-size:17px;line-height:18px;letter-spacing:-.5px;clip-path:polygon(34px 0,100% 0,calc(100% - 37px) 100%,0 100%)}
+.bdm .tg small{display:block;font-size:10px;line-height:11px}
+.bdm .i{right:34px;bottom:5px}
+.bdm .j{right:20px;top:2px;padding:0 13px 0 12px;font-size:11px}
+
+/* fragments */
+.bdm .rt .tt{margin-top:8px}
+.bdm .out{margin:-9px 0 0}
+.bdm .fr{display:grid;grid-template-columns:24px minmax(0,1fr);align-items:end}
+.bdm .fr div.auto{border-bottom:1.5px dotted var(--dot)}
+.bdm .fr textarea{height:31px;padding:9px 4px 1px;font-size:14px;line-height:21px}
+.bdm input[type=checkbox].ck{-webkit-appearance:none;appearance:none;display:block;width:13px;height:13px;margin:0 0 7px 5px;padding:0;background:var(--box);border:1px solid var(--off);border-radius:0;box-shadow:0 0 3px var(--sh);transform:rotate(45deg);cursor:pointer}
+.bdm input[type=checkbox].ck:checked{background:var(--ink);border-color:var(--ink)}
+.bdm input[type=checkbox].ck::before,.bdm input[type=checkbox].ck::after{content:none}
+.bdm .ck:checked + div.auto textarea{color:var(--off);text-decoration:line-through}
+.bdm .rt > .s{flex:1;min-height:92px;margin-top:10px}
+.bdm .rt > .s .lb{text-align:center}
+
+/* setting and the other actors */
+.bdm .mm{display:flex;gap:9px;margin:16px 0 14px}
+.bdm .mm > .cut{flex:1 1 0;min-height:136px}
+.bdm .mm > .o-pc{flex:0 0 200px}
+.bdm .mm > .o-pc .cut{height:100%}
+.bdm .mm .ln{min-height:26px}
+.bdm .me{display:block;margin-top:5px;font:400 13px/1 var(--bl);letter-spacing:1.5px;text-align:center}
+.bdm .st .cut{flex:1}
+.bdm .s .bk{padding-top:0}
+
+/* collected points */
+.bdm .cp{position:relative;height:192px}
+.bdm .cp .tt{position:absolute;left:0;top:0;margin:0}
+.bdm .cp .e{left:auto;right:0}
+.bdm .cp .tt.e{right:4px}
+.bdm .cp .tt.e b{letter-spacing:.5px;padding:0 27px}
+.bdm .wire{position:absolute;top:calc(var(--y) + 11px);left:120px;right:120px;height:7px;background:var(--bar)}
+.bdm .pl{position:absolute;left:0;top:var(--y);width:128px;height:29px;background:var(--box);box-shadow:0 0 3px var(--sh)}
+.bdm .pl input[type=text],.bdm .pl input[type=number]{height:29px;padding:0 4px 2px;text-align:center;font-weight:700;font-size:14px}
+.bdm .k{position:absolute;top:calc(var(--y) - 4px);left:calc(50% - var(--x));width:38px;height:38px;background:var(--box);box-shadow:0 0 3px var(--sh);transform:rotate(45deg);display:flex;align-items:center}
+.bdm .z{margin-left:36px}
+.bdm .k input[type=number]{transform:rotate(-45deg);text-align:center;padding:0;font:700 17px/24px var(--bt)}
+.bdm .ch{position:absolute;top:8px;font:400 14px/1 var(--bl);letter-spacing:1px}
+.bdm .ch .no{left:auto;right:-28px;top:8px;width:20px;height:20px;margin-top:-9px}
+.bdm .ch .no b{font-size:17px}
+.bdm .r1{--y:48px}
+.bdm .r2{--y:84px}
+.bdm .r3{--y:120px}
+.bdm .r4{--y:156px}
+.bdm .w1{left:calc(50% - 245px)}
+.bdm .k1{--x:247px}
+.bdm .w2{left:calc(50% - 165px)}
+.bdm .k2{--x:166px}
+.bdm .w3{left:calc(50% - 85px)}
+.bdm .k3{--x:85px}
+.bdm .w4{left:calc(50% - 5px)}
+.bdm .k4{--x:4px}
+.bdm .w5{left:calc(50% - -75px)}
+.bdm .k5{--x:-77px}
+.bdm .w6{left:calc(50% - -155px)}
+.bdm .k6{--x:-158px}
+
+/* main doctrines */
+.bdm .mt{margin-top:14px}
+.bdm .dr{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:6px}
+.bdm .dr .cut{min-height:236px}
+.bdm .dr .n > .dot{min-height:64px}
+.bdm .brk{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 8px}
+.bdm .brk .bk{min-height:46px}
+.bdm .brk .cn:nth-child(n+5){border-top:1.5px dotted var(--dot)}
+.bdm .cr{font:400 11px/1.5 var(--sans);color:var(--sub);text-align:center;margin:10px 0 0}
+
+/* sheet type: last, so that it wins over the display rules above */
+.t-type[value="ad"] ~ .bdm .o-pc,.bdm .o-ad{display:none}
+.t-type[value="ad"] ~ .bdm .o-ad{display:block}
+.t-type[value="ad"] ~ .bdm .fr.o-ad{display:grid}
+.t-type[value="ad"] ~ .bdm .st.o-ad{display:flex}
+
+/* auto height text fields (roll20kit/autogrow.py): the hidden mirror span and the textarea share one grid cell, field-sizing grows it while typing */
+.bdm div.auto{position:relative;display:grid;grid-template-columns:minmax(0,1fr);width:100%;min-width:0;flex:1 1 auto;align-self:stretch}
+.bdm span.mir{display:block;width:100%;min-width:0;margin:0;padding:3px 4px;background:transparent;color:var(--ink);border:0;border-radius:0;box-shadow:none;font:500 13px/1.5 var(--sans);outline:0}
+.bdm span.mir:focus{outline:1px solid var(--dot);outline-offset:-1px}
+body.sheet-darkmode .bdm span.mir{background-color:transparent;color:var(--ink)}
+.bdm span.mir.big{font:700 14.5px/1.4 var(--bt)}
+.bdm .bk span.mir{padding:2px 0 0}
+.bdm .fr span.mir{min-height:31px;padding:9px 4px 1px;font-size:14px;line-height:21px}
+.bdm .ck:checked + div.auto span.mir{color:var(--off);text-decoration:line-through}
+.bdm div.auto > span.mir{grid-area:1/1;display:block;visibility:hidden;white-space:pre-wrap;overflow-wrap:anywhere;word-break:break-word;pointer-events:none}
+.bdm div.auto > span.mir::after{content:"";display:inline-block}
+.bdm div.auto > textarea.at{grid-area:1/1;align-self:stretch;position:static;width:100%;height:auto;min-height:0;margin:0;overflow:hidden;resize:none;field-sizing:content}
+.bdm div.auto > textarea.at:focus{overflow-y:auto}
+/* end auto height text fields */

@@ -1,0 +1,9 @@
+{
+  "html": "bloodorium.html",
+  "css": "bloodorium.css",
+  "authors": "sai-korokoro",
+  "roll20userid": "9429405",
+  "preview": "bloodorium.png",
+  "instructions": "블러도리움(Bloodorium) 한국어 캐릭터 시트. 위쪽 드롭다운으로 전정자용 시트와 헛꽃용 시트를 고릅니다. 마름모 단추를 누르면 다이스 수를 물은 뒤 다이스 체크를 하고, 가장 높은 눈에 겹친 눈의 개수를 곱한 트라이엄프까지 계산해 보여 줍니다. 효과에 '다이스 체크: 3개'처럼 적으면 그 수가 미리 들어갑니다. 말풍선 단추는 굴리지 않고 내용만 채팅에 올립니다. 메인 독트린의 말풍선은 브레이크 효과를 빼고 올립니다. HP와 게이지는 직접 고칩니다.",
+  "legacy": false
+}
